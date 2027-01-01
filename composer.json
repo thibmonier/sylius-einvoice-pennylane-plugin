@@ -19,7 +19,7 @@
         "symfony/http-client": "^6.4 || ^7.4 || ^8.0",
         "symfony/http-client-contracts": "^3.0",
         "symfony/mime": "^6.4 || ^7.4 || ^8.0",
-        "tmonier/sylius-einvoice-transmission-plugin": "^0.2"
+        "tmonier/sylius-einvoice-transmission-plugin": "^0.3"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",
